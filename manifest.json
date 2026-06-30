@@ -1,0 +1,10 @@
+{
+  "name": "Interceptação",
+  "short_name": "Interceptação",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "orientation": "portrait",
+  "icons": []
+}
